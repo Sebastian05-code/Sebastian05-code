@@ -1,63 +1,69 @@
-<h1 align="center">Hola, soy Sebastián 👋</h1>
+# ¡Hola! Soy Sebastián 👋
 
 <p align="center">
-  Ingeniería de datos y automatización de procesos.<br>
-  Construyo pipelines que extraen, limpian y cargan datos sin intervención manual.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/sebasti%C3%A1n-mu%C3%B1oz-it/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:bysamy2013@gmail.com">
-    <img src="https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white" alt="Email">
+  <a href="https://github.com/Sebastian05-code">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&width=435&lines=Estudiante+de+Sistemas+en+UBA;Data+%26+Backend+Developer;Apasionado+por+la+Automatizaci%C3%B3n+e+IA" alt="Typing SVG" />
   </a>
 </p>
 
----
+Estudiante de la **Licenciatura en Sistemas (FCE-UBA)** apasionado por el Backend, la Ingeniería de Datos y la automatización de procesos. Constantemente buscando formas de integrar la inteligencia artificial en los flujos de trabajo diarios. 🚀
 
-### Sobre mí
+## 💻 Sobre mí
 
-- 📊 Trabajo en **datos**: extracción desde APIs y archivos, transformación, validación y persistencia analítica.
-- 🔧 Automatizo lo repetitivo: si un proceso se hace dos veces a mano, se puede scriptear.
-- 🧱 Me importa que el código sea **modular y reproducible**, no un notebook que solo corre en mi máquina.
-- 🌱 Actualmente profundizando en orquestación de pipelines y modelado de datos.
-
----
-
-### Tecnologías
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-6DB33F?style=flat-square&logo=fastapi&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+- 🎓 **Educación:** Estudiante de Licenciatura en Sistemas en la Universidad de Buenos Aires (FCE-UBA).
+- 🛠️ **Enfoque actual:** Profundizando en **Data Engineering** (ETL/ELT, Arquitecturas Lakehouse con Databricks/Azure) y automatización de procesos.
+- 🐍 **Proyectos recientes:** Creación de scripts de automatización en Python para generación de reportes y estructuración de bases de datos relacionales avanzadas con SQL.
+- 🤖 **Intereses:** MLOps, flujos de trabajo con agentes (Claude, Copilot), automatización con n8n y arquitectura de software.
+- 📚 **Aprendiendo siempre:** Actualmente explorando C# (POO), Next.js, y frameworks de backend como Django.
 
 ---
 
-### Proyecto destacado
+## 🛠️ Tecnologías y Herramientas
 
-#### 🌦️ [clima-argentina-etl](https://github.com/Sebastian05-code/clima-argentina-etl)
-
-Pipeline ETL modular que consolida datos meteorológicos históricos (2022–2023) de cuatro ciudades argentinas, combinando archivos CSV con la API de Open-Meteo. Incluye extracción, transformación, validación de calidad y carga en DuckDB para consulta analítica.
-
-`Python` · `pandas` · `DuckDB` · `REST API`
-
----
-
-### Estadísticas
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Sebastian05-code&show_icons=true&hide_border=true&theme=github_dark&hide_title=true&card_width=450">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sebastian05-code&show_icons=true&hide_border=true&hide_title=true&card_width=450" alt="Estadísticas de GitHub">
-  </picture>
+### Lenguajes
+<p left>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
 </p>
 
+### Datos, Backend y Frameworks
+<p left>
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+</p>
+
+### Automatización, Herramientas e IA
+<p left>
+  <img src="https://img.shields.io/badge/n8n-FF6D5W?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
+</p>
+
+---
+
+## 📊 Estadísticas de GitHub
+
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Sebastian05-code&layout=compact&hide_border=true&theme=github_dark&langs_count=8&card_width=450">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sebastian05-code&layout=compact&hide_border=true&langs_count=8&card_width=450" alt="Lenguajes más usados">
-  </picture>
+  <img src="https://github-readme-stats.vercel.app/api?username=Sebastian05-code&show_icons=true&theme=nord&hide_border=true&bg_color=0D1117&text_color=C9D1D9&icon_color=58A6FF&title_color=58A6FF" alt="Estadísticas de Sebastián" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sebastian05-code&layout=compact&theme=nord&hide_border=true&bg_color=0D1117&text_color=C9D1D9&title_color=58A6FF" alt="Lenguajes más usados" width="48%" />
+</p>
+
+---
+
+## 📫 Contáctame
+
+<p left>
+  <!-- Reemplaza el '#' con tu enlace real a LinkedIn -->
+  <a href="#" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <!-- Reemplaza el '#' con tu correo real si deseas que sea público -->
+  <a href="#">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
 </p>
